@@ -214,4 +214,3 @@ js/indicadores.js           # cálculo de KPIs y agregados de IU-05
 js/demo-historial.js        # historial demo determinista (16–26 nov)
 muestras/pedidos_ejemplo.csv
 ```
-# -gestion-logistica-pymes
