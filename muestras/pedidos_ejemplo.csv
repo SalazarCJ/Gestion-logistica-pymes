@@ -1,0 +1,14 @@
+cliente,telefono,direccion,zona,monto,observaciones
+Minimarket Santa Rosa,987123456,"Av. Brasil 1580, Pueblo Libre",Lima Moderna,156.40,Entregar antes de las 12
+Luis Alberto Gómez,912 456 789,"Jr. Junín 455, Cercado de Lima",Lima Centro,75.00,
+Textiles Gamarra SAC,945112233,"Jr. Gamarra 780, La Victoria",lima centro,"1,280.00",Carga voluminosa
+Rocío Huamán Pérez,+51 998123456,"Calle Las Gardenias 210, Independencia",Lima Norte,42.90,
+Farmacia Salud Total,4251234,"Av. Pachacútec 3120, Villa El Salvador",Lima Sur,310.75,
+Kevin Torres,99812345,"Av. Las Palmeras 410, Los Olivos",Lima Norte,58.00,Teléfono incompleto
+,987000111,"Av. Grau 300, Callao",Callao,90.00,Falta el nombre del cliente
+Sofía Castañeda,976111222,"Av. Ejército 1050, Callao",Callao,-20,Monto negativo
+Restaurante El Fogón,965222333,"Av. Huarochirí 560, Santa Anita",Lima Oeste,215.00,Zona inexistente
+Rocío Huamán Pérez,998123456,"Calle Las Gardenias 210, Independencia",Lima Norte,42.90,Posible duplicado
+Constructora Andes,934555666,Av. Separadora Industrial 2200,Lima Este,abc,Monto no numérico
+Boutique Camila,923444555,Av. Primavera 1340, Surco,Lima Moderna,189.90,Coma sin comillas
+Librería El Saber,956789123,"Av. Universitaria 1801, San Miguel",Lima Moderna,64.50,
